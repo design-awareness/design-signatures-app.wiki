@@ -6,7 +6,7 @@ Download and install the current version of node from the [official website](htt
 
 You can install VS Code from the [official website](https://code.visualstudio.com/). (I use [VSCodium](https://vscodium.com/), a project that provides pre-built binaries of VS Code without Microsoft telemetry/branding.)
 
-Alternatively, use a package manager (e.g., `brew install cask vscodium`)
+Alternatively, use a package manager (e.g., `brew cask install vscodium`)
 
 # Clone the design awareness app repository
 
