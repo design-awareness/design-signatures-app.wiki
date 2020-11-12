@@ -8,12 +8,6 @@ You can install VS Code from the [official website](https://code.visualstudio.co
 
 Alternatively, use a package manager (e.g., `brew install cask vscodium`)
 
-## Extensions
-
-In the extensions tab on activity bar, search for and install the following extensions if they aren't already:
-* Svelte for VS Code
-* Prettier - Code formatter
-
 # Clone the design awareness app repository
 
 ```sh
