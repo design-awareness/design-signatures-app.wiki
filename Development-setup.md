@@ -61,4 +61,4 @@ Error: Node Sass does not yet support your current environment: [...]
 
 Try rebuilding dependencies by running `npm rebuild` then reload the VSCode window.
 
-If this doesn't work, open a terminal and type `which node`. Copy the result, then open the VSCode settings and search for `svelte.language-server.runtime`. Paste the path to node as the value, then reload the VSCode window.
+If this doesn't work, open a terminal and type `which node`. Copy the result, then open the VSCode settings and search for `svelte.language-server.runtime`. Paste the path to node as the value, then reload the VSCode window. (You might have to run `npm rebuild` again after that if the build fails.)
