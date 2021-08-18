@@ -1,3 +1,10 @@
+# ⚠️ Important!
+The information on this page is not applicable to the latest version of the app.
+
+👉 **For up-to-date data specifications, visit <https://data.design-awareness.com/> or the [associated repository](https://github.com/design-awareness/data).** 👈
+
+---
+
 You can export data from your projects in JSON format for use in other applications or to help you create new visualizations.
 
 This page explains the configuration options available on the export page and the format of the exported data.
