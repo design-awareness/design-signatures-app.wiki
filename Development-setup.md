@@ -49,3 +49,32 @@ You should see a URL you can use to preview the app on other devices on the same
 In this example, you can go to http://192.168.1.128:5000/ on your phone to preview the app.
 
 Press Control-C in the terminal to stop the server.
+
+
+---
+
+# Git Workflow
+
+How to launch a new feature with a pull request!
+
+0. Before doing any work, make sure you're on `main` and up to date:
+   
+       git switch main && git pull
+
+1. Create a new branch locally (with `git switch -c`) to do development on. Choose a branch name that describes the feature you're working on, e.g., `new-project-card`
+
+       git switch -c <BRANCH_NAME>
+
+2. Make your changes and commit as usual! If you're changing multiple things, consider breaking your change into multiple commits (ideally, one commit per "thing" changed).
+
+3. Push the branch. The first time, you'll need to set the upstream branch with
+
+        git push -u origin <BRANCH_NAME>
+
+   but if you don't remember, you can just do `git push` and git will tell you what to do.
+
+4. Github will give you a link you can use to create a pull request in the terminal, or you can go to the repo online and you should see a button at the top prompting you to create a pull request from the new branch. You can still make a pull request if your work is still in progress, just be sure create a "draft pull request" instead.
+
+5. After a minute or two, Netlify will give you a link to the deploy preview in your PR. This is the link to share with others to view your changes in the app. This link will automatically update if you push additional commits to your branch!
+
+6. Once you're ready, mark your PR ready for review. It will be reviewed and, hopefully, merged! 🚀
