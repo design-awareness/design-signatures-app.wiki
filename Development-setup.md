@@ -11,11 +11,11 @@ Alternatively, use a package manager (e.g., `brew cask install visual-studio-cod
 # Clone the design awareness app repository
 
 ```sh
-$ git clone https://github.com/design-awareness/design-awareness-app
-Cloning into 'design-awareness-app'...
+$ git clone https://github.com/design-awareness/design-signatures-app
+Cloning into 'design-signatures-app'...
 ```
 
-Launch VSCode and open your new `design-awareness-app` directory. You may be prompted to install recommended extensions. Select **install**. If not, open the extensions sidebar, search for `@recommended`, and install the recommended extensions.
+Launch VSCode and open your new `design-signatures-app` directory. You may be prompted to install recommended extensions. Select **install**. If not, open the extensions sidebar, search for `@recommended`, and install the recommended extensions.
 
 # Install dependencies
 
