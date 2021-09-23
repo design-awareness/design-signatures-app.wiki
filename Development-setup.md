@@ -61,9 +61,15 @@ How to launch a new feature with a pull request!
    
        git switch main && git pull
 
+       # or, if you don't have `git switch`:
+       git checkout main && git pull
+
 1. Create a new branch locally (with `git switch -c`) to do development on. Choose a branch name that describes the feature you're working on, e.g., `new-project-card`
 
        git switch -c <BRANCH_NAME>
+
+       # or, if you don't have `git switch`:
+       git checkout -b <BRANCH_NAME>
 
 2. Make your changes and commit as usual! If you're changing multiple things, consider breaking your change into multiple commits (ideally, one commit per "thing" changed).
 
